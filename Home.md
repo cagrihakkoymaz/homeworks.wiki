@@ -1,7 +1,7 @@
 ```
 Author: cagrihakkoymaz
-Branch: example-task
-Commit: 2479f25e10b5aa7d49a12e7feaf0af8d61fb1ea1
+Branch: hello_world
+Commit: ee7d0924fb6e4f2fd4ffa6afe50a83d6d75543b0
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
